@@ -1,4 +1,4 @@
-import React, { useEffect, Suspense, lazy } from "react";
+import { useEffect, Suspense, lazy } from "react";
 import { useAnimatedCounter } from "../hooks/useAnimatedCounter";
 
 const HeroSpline = lazy(() => import('./HeroSpline').then(m => ({ default: m.HeroSpline })));
