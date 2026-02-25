@@ -25,7 +25,7 @@ export function StartSection() {
                         <div className="start-steps">
                             <div className="start-step">
                                 <div className="step-icon">
-                                    <span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/Section 6. How to start/Напишите «Консультация».svg')", WebkitMaskImage: "url('/icons/Section 6. How to start/Напишите «Консультация».svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
+                                    <span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/section-6-how-to-start/napishite-konsultatsiya.svg')", WebkitMaskImage: "url('/icons/section-6-how-to-start/napishite-konsultatsiya.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
                                 </div>
                                 <div>
                                     <h4>Напишите «Консультация»</h4>
@@ -34,7 +34,7 @@ export function StartSection() {
                             </div>
                             <div className="start-step">
                                 <div className="step-icon">
-                                    <span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/Section 6. How to start/Бесплатная диагностика.svg')", WebkitMaskImage: "url('/icons/Section 6. How to start/Бесплатная диагностика.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
+                                    <span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/section-6-how-to-start/besplatnaya-diagnostika.svg')", WebkitMaskImage: "url('/icons/section-6-how-to-start/besplatnaya-diagnostika.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
                                 </div>
                                 <div>
                                     <h4>Бесплатная диагностика</h4>
@@ -43,7 +43,7 @@ export function StartSection() {
                             </div>
                             <div className="start-step">
                                 <div className="step-icon">
-                                    <span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/Section 6. How to start/Сроки и стоимость.svg')", WebkitMaskImage: "url('/icons/Section 6. How to start/Сроки и стоимость.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
+                                    <span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/section-6-how-to-start/sroki-i-stoimost.svg')", WebkitMaskImage: "url('/icons/section-6-how-to-start/sroki-i-stoimost.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
                                 </div>
                                 <div>
                                     <h4>Сроки и стоимость</h4>
@@ -52,7 +52,7 @@ export function StartSection() {
                             </div>
                             <div className="start-step">
                                 <div className="step-icon">
-                                    <span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/Section 6. How to start/Мы сами пишем ТЗ.svg')", WebkitMaskImage: "url('/icons/Section 6. How to start/Мы сами пишем ТЗ.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
+                                    <span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/section-6-how-to-start/my-sami-pishem-tz.svg')", WebkitMaskImage: "url('/icons/section-6-how-to-start/my-sami-pishem-tz.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
                                 </div>
                                 <div>
                                     <h4>Мы сами пишем ТЗ</h4>

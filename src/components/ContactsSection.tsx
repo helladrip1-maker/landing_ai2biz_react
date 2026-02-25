@@ -34,7 +34,7 @@ export function ContactsSection() {
                 <div className="contacts-grid stagger">
                     <a href="https://t.me/mikhaildmitrenko" target="_blank" rel="noreferrer" className="contact-card reveal" style={{ '--i': 0 } as React.CSSProperties}>
                         <div className="contact-icon">
-                            <img src="/icons/Section 9. Contacts/Telegram.svg" alt="Telegram" className="w-8 h-8" />
+                            <img src="/icons/section-9-contacts/telegram.svg" alt="Telegram" className="w-8 h-8" />
                         </div>
                         <div>
                             <h4>Telegram</h4><span>@mikhaildmitrenko</span>
@@ -42,7 +42,7 @@ export function ContactsSection() {
                     </a>
                     <a href="https://t.me/it_ai2biz_bot" target="_blank" rel="noreferrer" className="contact-card reveal" style={{ '--i': 1 } as React.CSSProperties}>
                         <div className="contact-icon">
-                            <img src="/icons/Section 9. Contacts/Телеграм-бот AI2BIZ.svg" alt="Bot" className="w-8 h-8" />
+                            <img src="/icons/section-9-contacts/telegram-bot-ai2biz.svg" alt="Bot" className="w-8 h-8" />
                         </div>
                         <div>
                             <h4>Телеграм-бот AI2BIZ</h4><span>@it_ai2biz_bot</span>
@@ -50,7 +50,7 @@ export function ContactsSection() {
                     </a>
                     <a href="https://t.me/it_ai2biz" target="_blank" rel="noreferrer" className="contact-card reveal" style={{ '--i': 2 } as React.CSSProperties}>
                         <div className="contact-icon">
-                            <img src="/icons/Section 9. Contacts/Телеграм-канал AI2BIZ.svg" alt="Channel" className="w-8 h-8" />
+                            <img src="/icons/section-9-contacts/telegram-kanal-ai2biz.svg" alt="Channel" className="w-8 h-8" />
                         </div>
                         <div>
                             <h4>Телеграм-канал AI2BIZ</h4><span>@it_ai2biz</span>
@@ -58,7 +58,7 @@ export function ContactsSection() {
                     </a>
                     <a href="mailto:contact@ai2biz.ru" className="contact-card reveal" style={{ '--i': 3 } as React.CSSProperties}>
                         <div className="contact-icon">
-                            <img src="/icons/Section 9. Contacts/Почта.svg" alt="Email" className="w-8 h-8" />
+                            <img src="/icons/section-9-contacts/pochta.svg" alt="Email" className="w-8 h-8" />
                         </div>
                         <div>
                             <h4>Почта</h4><span>contact@ai2biz.ru</span>

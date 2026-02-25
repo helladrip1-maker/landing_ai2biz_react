@@ -39,7 +39,7 @@ export function PartnersConditions() {
                         </div>
                         <div className="partner-condition-card reveal">
                             <div className="card-icon">
-                                <span className="inline-block w-8 h-8 bg-current flex-shrink-0" style={{ maskImage: "url('/icons/Section 1. Hero/Окупаемость.svg')", WebkitMaskImage: "url('/icons/Section 1. Hero/Окупаемость.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
+                                <span className="inline-block w-8 h-8 bg-current flex-shrink-0" style={{ maskImage: "url('/icons/section-1-hero/okupaemost.svg')", WebkitMaskImage: "url('/icons/section-1-hero/okupaemost.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
                             </div>
                             <div className="card-content">
                                 <h3>Наценка партнёра</h3>

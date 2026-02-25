@@ -66,7 +66,7 @@ export function ServicesSection() {
                     <div className="service-card reveal" style={{ '--i': 0 } as React.CSSProperties}>
                         <span className="badge-label">Основное</span>
                         <div className="service-icon">
-                            <img src="/icons/Section 3/Бот-автоворонка в Telegram.svg" alt="Bot" className="w-10 h-10" />
+                            <img src="/icons/section-3/bot-avtovoronka-v-telegram.svg" alt="Bot" className="w-10 h-10" />
                         </div>
                         <h3>Бот-автоворонка в Telegram</h3>
                         <p className="who-fits">Для B2C</p>
@@ -79,7 +79,7 @@ export function ServicesSection() {
                     <div className="service-card reveal" style={{ '--i': 1 } as React.CSSProperties}>
                         <span className="badge-label">Основное</span>
                         <div className="service-icon">
-                            <img src="/icons/Section 3/ИИ для общения с клиентами.svg" alt="AI" className="w-10 h-10" />
+                            <img src="/icons/section-3/ii-dlya-obshcheniya-s-klientami.svg" alt="AI" className="w-10 h-10" />
                         </div>
                         <h3>ИИ для общения с клиентами</h3>
                         <p className="who-fits">Для любого бизнеса</p>
@@ -92,7 +92,7 @@ export function ServicesSection() {
                     <div className="service-card reveal" style={{ '--i': 2 } as React.CSSProperties}>
                         <span className="badge-label">Основное</span>
                         <div className="service-icon">
-                            <img src="/icons/Section 3/Автоматизация бизнес-процессов.svg" alt="Automation" className="w-10 h-10" />
+                            <img src="/icons/section-3/avtomatizatsiya-biznes-protsessov.svg" alt="Automation" className="w-10 h-10" />
                         </div>
                         <h3>Автоматизация бизнес-процессов</h3>
                         <p className="who-fits">Для внутренних задач</p>
@@ -107,7 +107,7 @@ export function ServicesSection() {
                     <div className="service-card reveal" style={{ '--i': 0 } as React.CSSProperties}>
                         <span className="badge-label">Дополнительно</span>
                         <div className="service-icon">
-                            <img src="/icons/Section 3/MVP для стартапов.svg" alt="MVP" className="w-7 h-7" />
+                            <img src="/icons/section-3/mvp-dlya-startapov.svg" alt="MVP" className="w-7 h-7" />
                         </div>
                         <h3>MVP для стартапов</h3>
                         <p>Быстрая разработка минимально жизнеспособного продукта с фокусом на ключевые функции</p>
@@ -119,7 +119,7 @@ export function ServicesSection() {
                     <div className="service-card reveal" style={{ '--i': 1 } as React.CSSProperties}>
                         <span className="badge-label">Дополнительно</span>
                         <div className="service-icon">
-                            <img src="/icons/Section 3/Сложные сайты и спецпроекты.svg" alt="Web" className="w-10 h-10" />
+                            <img src="/icons/section-3/slozhnye-saity-i-spetsproekty.svg" alt="Web" className="w-10 h-10" />
                         </div>
                         <h3>Сложные сайты и спецпроекты</h3>
                         <p>Технически сложные сайты и спецпроекты с нестандартными механиками</p>

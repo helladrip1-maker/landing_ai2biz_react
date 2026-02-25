@@ -41,7 +41,7 @@ export function Ticker() {
                 title="Перейти в бота"
             >
                 <img
-                    src="/icons/ticker bot link.svg"
+                    src="/icons/ticker-bot-link.svg"
                     alt="Bot Link"
                     className="w-5 h-5 group-hover:scale-110 transition-transform"
                 />

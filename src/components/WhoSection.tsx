@@ -31,7 +31,7 @@ export function WhoSection() {
                 <div className="who-grid stagger">
                     <div className="who-card reveal" style={{ '--i': 0 } as React.CSSProperties}>
                         <div className="icon-wrap">
-                            <img src="/icons/section 2/B2C со стабильным потоком заявок.svg" alt="B2C" className="w-8 h-8 flex-shrink-0" />
+                            <img src="/icons/section-2/b2c-so-stabilnym-potokom-zayavok.svg" alt="B2C" className="w-8 h-8 flex-shrink-0" />
                         </div>
                         <h3>B2C со стабильным потоком заявок</h3>
                         <p>Компании с 100+ заявками в месяц, у которых проблемы с конверсиями, неквалифицированными лидами и завалами в CRM</p>
@@ -39,7 +39,7 @@ export function WhoSection() {
 
                     <div className="who-card reveal" style={{ '--i': 1 } as React.CSSProperties}>
                         <div className="icon-wrap">
-                            <img src="/icons/section 2/Компании с рутиной.svg" alt="Routine" className="w-8 h-8 flex-shrink-0" />
+                            <img src="/icons/section-2/kompanii-s-rutinoi.svg" alt="Routine" className="w-8 h-8 flex-shrink-0" />
                         </div>
                         <h3>Компании с рутиной</h3>
                         <p>Бизнесы, которые тратят часы на ручные повторяющиеся задачи: обработку заявок, ответы клиентам, ведение отчётности</p>
@@ -47,7 +47,7 @@ export function WhoSection() {
 
                     <div className="who-card reveal" style={{ '--i': 2 } as React.CSSProperties}>
                         <div className="icon-wrap">
-                            <img src="/icons/section 2/Слабая отчётность.svg" alt="Reporting" className="w-8 h-8 flex-shrink-0" />
+                            <img src="/icons/section-2/slabaya-otchetnost.svg" alt="Reporting" className="w-8 h-8 flex-shrink-0" />
                         </div>
                         <h3>Слабая отчётность</h3>
                         <p>Компании со слабой отчётностью и контролем — внедряем автоматические дашборды и уведомления</p>
@@ -55,7 +55,7 @@ export function WhoSection() {
 
                     <div className="who-card reveal" style={{ '--i': 3 } as React.CSSProperties}>
                         <div className="icon-wrap">
-                            <img src="/icons/section 2/Стартапы и MVP.svg" alt="MVP" className="w-8 h-8 flex-shrink-0" />
+                            <img src="/icons/section-2/startapy-i-mvp.svg" alt="MVP" className="w-8 h-8 flex-shrink-0" />
                         </div>
                         <h3>Стартапы и MVP</h3>
                         <p>Стартапы и компании, которым нужно быстро сделать MVP или сайт со сложными механиками</p>

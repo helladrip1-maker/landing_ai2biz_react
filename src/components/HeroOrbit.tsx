@@ -2,22 +2,22 @@ import { useEffect, useState } from 'react';
 
 const blocks = [
     {
-        title: "Заявки ×2.5", sub: "Рост конверсий", icon: "/icons/Section 1. Hero/Заявки ×2.5.svg"
+        title: "Заявки ×2.5", sub: "Рост конверсий", icon: "/icons/section-1-hero/zayavki-25.svg"
     },
     {
-        title: "Окупаемость", sub: "от 2 недель", icon: "/icons/Section 1. Hero/Окупаемость.svg"
+        title: "Окупаемость", sub: "от 2 недель", icon: "/icons/section-1-hero/okupaemost.svg"
     },
     {
-        title: "Авто-квалификация", sub: "Продажи только квалам", icon: "/icons/Section 1. Hero/automatic qualification.svg"
+        title: "Авто-квалификация", sub: "Продажи только квалам", icon: "/icons/section-1-hero/automatic-qualification.svg"
     },
     {
-        title: "Лид не забудет про вас", sub: "Бот дожмёт до анкеты", icon: "/icons/Section 1. Hero/Лид не забудет про вас.svg"
+        title: "Лид не забудет про вас", sub: "Бот дожмёт до анкеты", icon: "/icons/section-1-hero/lid-ne-zabudet-pro-vas.svg"
     },
     {
-        title: "Все лиды в CRM", sub: "Бот заполнит карточку", icon: "/icons/Section 1. Hero/Все лиды в CRM.svg"
+        title: "Все лиды в CRM", sub: "Бот заполнит карточку", icon: "/icons/section-1-hero/vse-lidy-v-crm.svg"
     },
     {
-        title: "Ответы 24/7", sub: "Без выходных", icon: "/icons/Section 1. Hero/Ответы 24:7.svg"
+        title: "Ответы 24/7", sub: "Без выходных", icon: "/icons/section-1-hero/otvety-247.svg"
     }
 ];
 

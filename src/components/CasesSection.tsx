@@ -91,19 +91,19 @@ export function CasesSection() {
                                     <p>Разработали бот-автоворонку для компании по релокации в Германию. Бот квалифицирует лидов, прогревает и доводит до консультации, добавляя всех квалифицированных лидов в CRM.</p>
                                     <div className="case-metrics">
                                         <div className="case-metric">
-                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/Section 4. results:cases/Case 1/person.crop.circle.badge.checkmark.svg')", WebkitMaskImage: "url('/icons/Section 4. results:cases/Case 1/person.crop.circle.badge.checkmark.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Заявки выросли в 2.5 раза</span>
+                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/section-4-resultscases/case-1/personcropcirclebadgecheckmark.svg')", WebkitMaskImage: "url('/icons/section-4-resultscases/case-1/personcropcirclebadgecheckmark.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Заявки выросли в 2.5 раза</span>
                                         </div>
                                         <div className="case-metric">
-                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/Section 4. results:cases/Case 1/Доля квала +17 п.п..svg')", WebkitMaskImage: "url('/icons/Section 4. results:cases/Case 1/Доля квала +17 п.п..svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Доля квала +17 п.п.</span>
+                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/section-4-resultscases/case-1/dolya-kvala-17-pp.svg')", WebkitMaskImage: "url('/icons/section-4-resultscases/case-1/dolya-kvala-17-pp.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Доля квала +17 п.п.</span>
                                         </div>
                                         <div className="case-metric">
-                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/Section 4. results:cases/Case 1/Окупаемость — 2 недели.svg')", WebkitMaskImage: "url('/icons/Section 4. results:cases/Case 1/Окупаемость — 2 недели.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Окупаемость — 2 недели</span>
+                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/section-4-resultscases/case-1/okupaemost-2-nedeli.svg')", WebkitMaskImage: "url('/icons/section-4-resultscases/case-1/okupaemost-2-nedeli.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Окупаемость — 2 недели</span>
                                         </div>
                                     </div>
                                     <a href="https://t.me/Deutscher_Agent_bot" target="_blank" rel="noreferrer" className="btn btn-outline btn-sm group" style={{ marginTop: '20px' }}>Посмотреть бота <span className="inline-block w-5 h-5 ml-2 bg-primary group-hover:bg-white transition-colors flex-shrink-0" style={{ maskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", WebkitMaskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></a>
                                 </div>
                                 <div className="case-visual">
-                                    <img src="/Cases/Case%201%20Deutscher.png" alt="Deutscher Agent Case" className="case-img" />
+                                    <img src="/cases/case-1-deutscher.png" alt="Deutscher Agent Case" className="case-img" />
                                 </div>
                             </div>
                         </div>
@@ -115,15 +115,15 @@ export function CasesSection() {
                                     <p>Разработали сайт со сложной механикой розыгрыша для внутренней лотереи на 1000 сотрудников Экспобанка.</p>
                                     <div className="case-metrics">
                                         <div className="case-metric">
-                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/Section 4. results:cases/case 2/Реализация за 2 недели.svg')", WebkitMaskImage: "url('/icons/Section 4. results:cases/case 2/Реализация за 2 недели.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Сложная механика розыгрыша</span>
+                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/section-4-resultscases/case-2/realizatsiya-za-2-nedeli.svg')", WebkitMaskImage: "url('/icons/section-4-resultscases/case-2/realizatsiya-za-2-nedeli.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Сложная механика розыгрыша</span>
                                         </div>
                                         <div className="case-metric">
-                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/Section 4. results:cases/case 2/hare.circle.fill.svg')", WebkitMaskImage: "url('/icons/Section 4. results:cases/case 2/hare.circle.fill.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Реализация за 2 недели</span>
+                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/section-4-resultscases/case-2/harecirclefill.svg')", WebkitMaskImage: "url('/icons/section-4-resultscases/case-2/harecirclefill.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Реализация за 2 недели</span>
                                         </div>
                                     </div>
                                 </div>
                                 <div className="case-visual">
-                                    <img src="/Cases/Case%204%20Expo.png" alt="Expobank Case" className="case-img" />
+                                    <img src="/cases/case-4-expo.png" alt="Expobank Case" className="case-img" />
                                 </div>
                             </div>
                         </div>
@@ -135,19 +135,19 @@ export function CasesSection() {
                                     <p>Составили базу знаний и обучили искусственный интеллект для ответов подписчикам в комментариях Telegram-канала. Бот отвечает 24/7, а сложные вопросы передаёт оператору.</p>
                                     <div className="case-metrics">
                                         <div className="case-metric">
-                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/Section 4. results:cases/Case 3/Минус 5 часов рутины в день.svg')", WebkitMaskImage: "url('/icons/Section 4. results:cases/Case 3/Минус 5 часов рутины в день.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Минус 5 часов рутины в день</span>
+                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/section-4-resultscases/case-3/minus-5-chasov-rutiny-v-den.svg')", WebkitMaskImage: "url('/icons/section-4-resultscases/case-3/minus-5-chasov-rutiny-v-den.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Минус 5 часов рутины в день</span>
                                         </div>
                                         <div className="case-metric">
-                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/Section 4. results:cases/Case 3/Ответы клиентам 24:7.svg')", WebkitMaskImage: "url('/icons/Section 4. results:cases/Case 3/Ответы клиентам 24:7.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Ответы клиентам 24/7</span>
+                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/section-4-resultscases/case-3/otvety-klientam-247.svg')", WebkitMaskImage: "url('/icons/section-4-resultscases/case-3/otvety-klientam-247.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Ответы клиентам 24/7</span>
                                         </div>
                                         <div className="case-metric">
-                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/Section 4. results:cases/Case 3/Сложные вопросы → человеку.svg')", WebkitMaskImage: "url('/icons/Section 4. results:cases/Case 3/Сложные вопросы → человеку.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Сложные вопросы → человеку</span>
+                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/section-4-resultscases/case-3/slozhnye-voprosy-cheloveku.svg')", WebkitMaskImage: "url('/icons/section-4-resultscases/case-3/slozhnye-voprosy-cheloveku.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Сложные вопросы → человеку</span>
                                         </div>
                                     </div>
                                     <a href="https://t.me/deutscheragent_consult" target="_blank" rel="noreferrer" className="btn btn-outline btn-sm group" style={{ marginTop: '20px' }}>Открыть канал <span className="inline-block w-5 h-5 ml-2 bg-primary group-hover:bg-white transition-colors flex-shrink-0" style={{ maskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", WebkitMaskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></a>
                                 </div>
                                 <div className="case-visual">
-                                    <img src="/Cases/Case%202%20chatbot.png" alt="Deutscher Agent Chatbot Case" className="case-img" />
+                                    <img src="/cases/case-2-chatbot.png" alt="Deutscher Agent Chatbot Case" className="case-img" />
                                 </div>
                             </div>
                         </div>
@@ -159,18 +159,18 @@ export function CasesSection() {
                                     <p>Внедрили ИИ-систему для автоматической сортировки и обработки входящих писем от немецких работодателей.</p>
                                     <div className="case-metrics">
                                         <div className="case-metric">
-                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/Section 4. results:cases/Case 4/Автоматическая сортировка 5000 писем в день.svg')", WebkitMaskImage: "url('/icons/Section 4. results:cases/Case 4/Автоматическая сортировка 5000 писем в день.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Автоматическая сортировка 5000 писем в день</span>
+                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/section-4-resultscases/case-4/avtomaticheskaya-sortirovka-5000-pisem-v-den.svg')", WebkitMaskImage: "url('/icons/section-4-resultscases/case-4/avtomaticheskaya-sortirovka-5000-pisem-v-den.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Автоматическая сортировка 5000 писем в день</span>
                                         </div>
                                         <div className="case-metric">
-                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/Section 4. results:cases/Case 4/Снижение затрат времени сотрудника на 80%25.svg')", WebkitMaskImage: "url('/icons/Section 4. results:cases/Case 4/Снижение затрат времени сотрудника на 80%25.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Снижение затрат времени сотрудника на 80%</span>
+                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/section-4-resultscases/case-4/Снижение затрат времени сотрудника на 80%25.svg')", WebkitMaskImage: "url('/icons/section-4-resultscases/case-4/Снижение затрат времени сотрудника на 80%25.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Снижение затрат времени сотрудника на 80%</span>
                                         </div>
                                         <div className="case-metric">
-                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/Section 4. results:cases/Case 4/Окупаемость — меньше недели.svg')", WebkitMaskImage: "url('/icons/Section 4. results:cases/Case 4/Окупаемость — меньше недели.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Окупаемость — меньше недели</span>
+                                            <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/section-4-resultscases/case-4/okupaemost-menshe-nedeli.svg')", WebkitMaskImage: "url('/icons/section-4-resultscases/case-4/okupaemost-menshe-nedeli.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Окупаемость — меньше недели</span>
                                         </div>
                                     </div>
                                 </div>
                                 <div className="case-visual">
-                                    <img src="/Cases/Case%203%20letters.png" alt="Email Sorting Case" className="case-img" />
+                                    <img src="/cases/case-3-letters.png" alt="Email Sorting Case" className="case-img" />
                                 </div>
                             </div>
                         </div>

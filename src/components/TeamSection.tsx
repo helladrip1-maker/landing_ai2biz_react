@@ -37,19 +37,19 @@ export function TeamSection() {
                     </div>
                     <div className="team-visual reveal-right stagger">
                         <div className="team-member" style={{ '--i': 0 } as React.CSSProperties}>
-                            <div className="avatar"><img src="/team/Mikhail.jpg" alt="Михаил" /></div>
+                            <div className="avatar"><img src="/team/mikhail.jpg" alt="Михаил" /></div>
                             <h4>Михаил</h4><span>Основатель</span>
                         </div>
                         <div className="team-member" style={{ '--i': 1 } as React.CSSProperties}>
-                            <div className="avatar"><img src="/team/Nikita.jpg" alt="Никита" /></div>
+                            <div className="avatar"><img src="/team/nikita.jpg" alt="Никита" /></div>
                             <h4>Никита</h4><span>Аналитик</span>
                         </div>
                         <div className="team-member" style={{ '--i': 2 } as React.CSSProperties}>
-                            <div className="avatar"><img src="/team/Kirill.jpg" alt="Кирилл" /></div>
+                            <div className="avatar"><img src="/team/kirill.jpg" alt="Кирилл" /></div>
                             <h4>Кирилл</h4><span>Тимлид разработки</span>
                         </div>
                         <div className="team-member" style={{ '--i': 3 } as React.CSSProperties}>
-                            <div className="avatar"><img src="/team/Grigorii.jpg" alt="Григорий" /></div>
+                            <div className="avatar"><img src="/team/grigorii.jpg" alt="Григорий" /></div>
                             <h4>Григорий</h4><span>Маркетинг</span>
                         </div>
                     </div>

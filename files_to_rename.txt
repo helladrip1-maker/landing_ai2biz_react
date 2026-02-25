@@ -1,0 +1,77 @@
+public/Cases/Case 1 Deutscher.png
+public/Cases/Case 2 chatbot.png
+public/Cases/Case 3 letters.png
+public/Cases/Case 4 Expo.png
+public/icons/Page 2. Partnership
+public/icons/Page 2. Partnership/Section 1. Hero
+public/icons/Page 2. Partnership/Section 3
+public/icons/Page 2. Partnership/Section 3/MVP для стартапов.svg
+public/icons/Page 2. Partnership/Section 3/Автоматизация бизнес-процессов.svg
+public/icons/Page 2. Partnership/Section 3/Бот-автоворонка в Telegram.svg
+public/icons/Page 2. Partnership/Section 3/ИИ для общения с клиентами.svg
+public/icons/Page 2. Partnership/Section 3/Сложные сайты и спецпроекты.svg
+public/icons/Page 2. Partnership/Section 4. Partnership options
+public/icons/Page 2. Partnership/Section 5. Trust
+public/icons/Page 2. Partnership/Section 5. Trust/Гарантии.svg
+public/icons/Page 2. Partnership/Section 5. Trust/О команде.svg
+public/icons/Page 2. Partnership/Section 5. Trust/О компании.svg
+public/icons/Page 2. Partnership/Section 6. Footer
+public/icons/Page 2. Partnership/section 2
+public/icons/Page 2. Partnership/section 2/Агентства по упаковке и продакшену.svg
+public/icons/Page 2. Partnership/section 2/Консультанты по продажам и CRM.svg
+public/icons/Page 2. Partnership/section 2/Консультанты по эффективности.svg
+public/icons/Page 2. Partnership/section 2/Маркетинговые агентства – лидогенераторы.svg
+public/icons/Section 1. Hero
+public/icons/Section 1. Hero/automatic qualification.svg
+public/icons/Section 1. Hero/examine cases.svg
+public/icons/Section 1. Hero/Антикризисная автоматизация.svg
+public/icons/Section 1. Hero/Все лиды в CRM.svg
+public/icons/Section 1. Hero/Заявки ×2.5.svg
+public/icons/Section 1. Hero/Лид не забудет про вас.svg
+public/icons/Section 1. Hero/Окупаемость.svg
+public/icons/Section 1. Hero/Ответы 24:7.svg
+public/icons/Section 10. Footer
+public/icons/Section 3
+public/icons/Section 3/MVP для стартапов.svg
+public/icons/Section 3/Автоматизация бизнес-процессов.svg
+public/icons/Section 3/Бот-автоворонка в Telegram.svg
+public/icons/Section 3/ИИ для общения с клиентами.svg
+public/icons/Section 3/Сложные сайты и спецпроекты.svg
+public/icons/Section 4. results:cases
+public/icons/Section 4. results:cases/Case 1
+public/icons/Section 4. results:cases/Case 1/Доля квала +17 п.п..svg
+public/icons/Section 4. results:cases/Case 1/Окупаемость — 2 недели.svg
+public/icons/Section 4. results:cases/Case 3
+public/icons/Section 4. results:cases/Case 3/Минус 5 часов рутины в день.svg
+public/icons/Section 4. results:cases/Case 3/Ответы клиентам 24:7.svg
+public/icons/Section 4. results:cases/Case 3/Сложные вопросы → человеку.svg
+public/icons/Section 4. results:cases/Case 4
+public/icons/Section 4. results:cases/Case 4/Автоматическая сортировка 5000 писем в день.svg
+public/icons/Section 4. results:cases/Case 4/Окупаемость — меньше недели.svg
+public/icons/Section 4. results:cases/Case 4/Снижение затрат времени сотрудника на 80%.svg
+public/icons/Section 4. results:cases/case 2
+public/icons/Section 4. results:cases/case 2/Реализация за 2 недели.svg
+public/icons/Section 5. Workflow
+public/icons/Section 6. How to start
+public/icons/Section 6. How to start/Бесплатная диагностика.svg
+public/icons/Section 6. How to start/Мы сами пишем ТЗ.svg
+public/icons/Section 6. How to start/Напишите «Консультация».svg
+public/icons/Section 6. How to start/Сроки и стоимость.svg
+public/icons/Section 7. Trust
+public/icons/Section 7. Trust/15+ реализованных проектов.svg
+public/icons/Section 7. Trust/Детализация ТЗ.svg
+public/icons/Section 7. Trust/Команда из 8 человек.svg
+public/icons/Section 7. Trust/Понятный язык.svg
+public/icons/Section 7. Trust/Прозрачность договор и сроки.svg
+public/icons/Section 7. Trust/Экспобанк и Deutscher Agent.svg
+public/icons/Section 8. Team
+public/icons/Section 9. Contacts
+public/icons/Section 9. Contacts/Почта.svg
+public/icons/Section 9. Contacts/Телеграм-бот AI2BIZ.svg
+public/icons/Section 9. Contacts/Телеграм-канал AI2BIZ.svg
+public/icons/section 2
+public/icons/section 2/B2C со стабильным потоком заявок.svg
+public/icons/section 2/Компании с рутиной.svg
+public/icons/section 2/Слабая отчётность.svg
+public/icons/section 2/Стартапы и MVP.svg
+public/icons/ticker bot link.svg

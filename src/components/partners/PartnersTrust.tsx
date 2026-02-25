@@ -30,7 +30,7 @@ export function PartnersTrust() {
                 <div className="trust-grid stagger">
                     <div className="trust-card reveal" style={{ '--i': 0 } as React.CSSProperties}>
                         <div className="trust-icon">
-                            <img src="/icons/Page 2. Partnership/Section 5. Trust/О компании.svg" alt="Company" className="w-10 h-10" />
+                            <img src="/icons/page-2-partnership/section-5-trust/o-kompanii.svg" alt="Company" className="w-10 h-10" />
                         </div>
                         <div>
                             <h4>О компании</h4>
@@ -39,7 +39,7 @@ export function PartnersTrust() {
                     </div>
                     <div className="trust-card reveal" style={{ '--i': 1 } as React.CSSProperties}>
                         <div className="trust-icon">
-                            <img src="/icons/Page 2. Partnership/Section 5. Trust/О команде.svg" alt="Team" className="w-10 h-10" />
+                            <img src="/icons/page-2-partnership/section-5-trust/o-komande.svg" alt="Team" className="w-10 h-10" />
                         </div>
                         <div>
                             <h4>О команде</h4>
@@ -48,7 +48,7 @@ export function PartnersTrust() {
                     </div>
                     <div className="trust-card reveal" style={{ '--i': 2 } as React.CSSProperties}>
                         <div className="trust-icon">
-                            <img src="/icons/Page 2. Partnership/Section 5. Trust/Гарантии.svg" alt="Guarantees" className="w-10 h-10" />
+                            <img src="/icons/page-2-partnership/section-5-trust/garantii.svg" alt="Guarantees" className="w-10 h-10" />
                         </div>
                         <div>
                             <h4>Гарантии</h4>

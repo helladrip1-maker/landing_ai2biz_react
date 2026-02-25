@@ -1,6 +1,7 @@
-import { useEffect } from "react";
+import React, { useEffect, Suspense, lazy } from "react";
 import { useAnimatedCounter } from "../hooks/useAnimatedCounter";
-import { HeroSpline } from "./HeroSpline";
+
+const HeroSpline = lazy(() => import('./HeroSpline').then(m => ({ default: m.HeroSpline })));
 import { HeroOrbit } from "./HeroOrbit";
 
 export function Hero() {
@@ -62,7 +63,9 @@ export function Hero() {
 
     return (
         <section className="hero" id="hero">
-            <HeroSpline />
+            <Suspense fallback={<div className="absolute inset-0 bg-white" />}>
+                <HeroSpline />
+            </Suspense>
             <div className="container-custom relative z-10 pointer-events-none">
                 <div className="hero-content">
                     <div className="hero-text pointer-events-auto">
@@ -72,11 +75,11 @@ export function Hero() {
                         <div className="hero-buttons reveal">
                             <a href="https://t.me/it_ai2biz_bot?start=consult" target="_blank" rel="noreferrer" className="btn btn-primary">
                                 Попасть на разбор
-                                <img src="/icons/CTA's/arrow.up.right.svg" alt="Arrow" className="btn-icon w-5 h-5 ml-2 flex-shrink-0" />
+                                <img src="/icons/ctas/arrowupright.svg" alt="Arrow" className="btn-icon w-5 h-5 ml-2 flex-shrink-0" />
                             </a>
                             <a href="#cases" className="btn btn-secondary">
                                 Изучить кейсы
-                                <span className="w-5 h-5 ml-2 flex-shrink-0 bg-primary" style={{ maskImage: "url('/icons/Section 1. Hero/examine cases.svg')", WebkitMaskImage: "url('/icons/Section 1. Hero/examine cases.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
+                                <span className="w-5 h-5 ml-2 flex-shrink-0 bg-primary" style={{ maskImage: "url('/icons/section-1-hero/examine-cases.svg')", WebkitMaskImage: "url('/icons/section-1-hero/examine-cases.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
                             </a>
                         </div>
                         <div className="hero-stats reveal">
@@ -96,7 +99,7 @@ export function Hero() {
                     </div>
                     <div className="hero-visual reveal-right relative">
                         <div className="hero-badge absolute z-30 top-[35%] left-1/2 -translate-x-1/2 pointer-events-auto" style={{ marginTop: '130px', marginLeft: '75px' }}>
-                            <span className="w-4 h-4 mr-2 flex-shrink-0 bg-primary" style={{ maskImage: "url('/icons/Section 1. Hero/Антикризисная автоматизация.svg')", WebkitMaskImage: "url('/icons/Section 1. Hero/Антикризисная автоматизация.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
+                            <span className="w-4 h-4 mr-2 flex-shrink-0 bg-primary" style={{ maskImage: "url('/icons/section-1-hero/antikrizisnaya-avtomatizatsiya.svg')", WebkitMaskImage: "url('/icons/section-1-hero/antikrizisnaya-avtomatizatsiya.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
                             Антикризисная автоматизация
                         </div>
                         <HeroOrbit />

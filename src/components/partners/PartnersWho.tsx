@@ -30,28 +30,28 @@ export function PartnersWho() {
                 <div className="who-grid stagger">
                     <div className="who-card reveal" style={{ '--i': 0 } as React.CSSProperties}>
                         <div className="icon-wrap">
-                            <img src="/icons/Page 2. Partnership/section 2/Маркетинговые агентства – лидогенераторы.svg" alt="Marketing" className="w-10 h-10" />
+                            <img src="/icons/page-2-partnership/section-2/marketingovye-agentstva-lidogeneratory.svg" alt="Marketing" className="w-10 h-10" />
                         </div>
                         <h3>Маркетинговые агентства – лидогенераторы</h3>
                         <p>Таргетологи, контекстники, SMM-агентства. Увеличиваем эффективность рекламных кампаний за счёт автоворонок и ИИ.</p>
                     </div>
                     <div className="who-card reveal" style={{ '--i': 1 } as React.CSSProperties}>
                         <div className="icon-wrap">
-                            <img src="/icons/Page 2. Partnership/section 2/Консультанты по продажам и CRM.svg" alt="CRM" className="w-10 h-10" />
+                            <img src="/icons/page-2-partnership/section-2/konsultanty-po-prodazham-i-crm.svg" alt="CRM" className="w-10 h-10" />
                         </div>
                         <h3>Консультанты по продажам и CRM</h3>
                         <p>Наводим порядок в CRM, автоматизируем воронку и повышаем эффективность ваших решений в разы.</p>
                     </div>
                     <div className="who-card reveal" style={{ '--i': 2 } as React.CSSProperties}>
                         <div className="icon-wrap">
-                            <img src="/icons/Page 2. Partnership/section 2/Агентства по упаковке и продакшену.svg" alt="Design" className="w-10 h-10" />
+                            <img src="/icons/page-2-partnership/section-2/agentstva-po-upakovke-i-prodakshenu.svg" alt="Design" className="w-10 h-10" />
                         </div>
                         <h3>Агентства по упаковке и продакшену</h3>
                         <p>Стратеги и дизайнеры. Снимаем ваши барьеры в реализации технически сложных проектов.</p>
                     </div>
                     <div className="who-card reveal" style={{ '--i': 3 } as React.CSSProperties}>
                         <div className="icon-wrap">
-                            <img src="/icons/Page 2. Partnership/section 2/Консультанты по эффективности.svg" alt="Efficiency" className="w-10 h-10" />
+                            <img src="/icons/page-2-partnership/section-2/konsultanty-po-effektivnosti.svg" alt="Efficiency" className="w-10 h-10" />
                         </div>
                         <h3>Консультанты по эффективности</h3>
                         <p>Поможем усилить ваши предложения автоматизацией бизнес-процессов под ключ.</p>

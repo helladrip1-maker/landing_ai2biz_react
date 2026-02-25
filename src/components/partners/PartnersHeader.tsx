@@ -57,7 +57,7 @@ export function PartnersHeader() {
                     </nav>
                     <a href="https://t.me/mikhaildmitrenko" target="_blank" rel="noreferrer" className="header-cta">
                         Стать партнером
-                        <img src="/icons/CTA's/arrow.up.right.svg" alt="Arrow" className="w-5 h-5 ml-2" />
+                        <img src="/icons/ctas/arrowupright.svg" alt="Arrow" className="w-5 h-5 ml-2" />
                     </a>
                     <div className={`burger ${isMenuOpen ? 'active' : ''}`} id="burger" onClick={toggleMenu}>
                         <span></span><span></span><span></span>
@@ -73,7 +73,7 @@ export function PartnersHeader() {
                 <a href="#contacts" className="mobile-link" onClick={handleLinkClick}>Контакты</a>
                 <a href="https://t.me/mikhaildmitrenko" target="_blank" rel="noreferrer" className="btn btn-primary" onClick={() => setIsMenuOpen(false)}>
                     Стать партнером
-                    <img src="/icons/CTA's/arrow.up.right.svg" alt="Arrow" className="w-5 h-5 ml-2" />
+                    <img src="/icons/ctas/arrowupright.svg" alt="Arrow" className="w-5 h-5 ml-2" />
                 </a>
             </div>
         </>

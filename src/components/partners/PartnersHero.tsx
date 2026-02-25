@@ -26,7 +26,7 @@ export function PartnersHero() {
                 <div className="hero-content" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center' }}>
                     <div className="hero-text" style={{ maxWidth: '100%', width: '100%' }}>
                         <div className="hero-badge reveal" style={{ margin: '0 auto 20px' }}>
-                            <span className="inline-block w-5 h-5 mr-2 bg-primary flex-shrink-0" style={{ maskImage: "url('/icons/Page 2. Partnership/Section 1. Hero/dollarsign.arrow.trianglehead.counterclockwise.rotate.90.svg')", WebkitMaskImage: "url('/icons/Page 2. Partnership/Section 1. Hero/dollarsign.arrow.trianglehead.counterclockwise.rotate.90.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
+                            <span className="inline-block w-5 h-5 mr-2 bg-primary flex-shrink-0" style={{ maskImage: "url('/icons/page-2-partnership/section-1-hero/dollarsignarrowtriangleheadcounterclockwiserotate90.svg')", WebkitMaskImage: "url('/icons/page-2-partnership/section-1-hero/dollarsignarrowtriangleheadcounterclockwiserotate90.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
                             Партнёрская программа
                         </div>
                         <h1 className="hero-title reveal" style={{ fontSize: '56px' }}>
@@ -39,7 +39,7 @@ export function PartnersHero() {
                         <div className="hero-buttons reveal" style={{ justifyContent: 'center' }}>
                             <a href="https://t.me/mikhaildmitrenko" target="_blank" rel="noreferrer" className="btn btn-primary">
                                 Обсудить партнёрство
-                                <img src="/icons/CTA's/arrow.up.right.svg" alt="Arrow" className="w-5 h-5 ml-2" />
+                                <img src="/icons/ctas/arrowupright.svg" alt="Arrow" className="w-5 h-5 ml-2" />
                             </a>
                         </div>
                     </div>

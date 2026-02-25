@@ -30,7 +30,7 @@ export function TrustSection() {
                 <div className="trust-grid stagger">
                     <div className="trust-card reveal" style={{ '--i': 0 } as React.CSSProperties}>
                         <div className="trust-icon">
-                            <img src="/icons/Section 7. Trust/15+ реализованных проектов.svg" alt="Projects" className="w-10 h-10" />
+                            <img src="/icons/section-7-trust/15-realizovannykh-proektov.svg" alt="Projects" className="w-10 h-10" />
                         </div>
                         <div>
                             <h4>15+ реализованных проектов</h4>
@@ -39,7 +39,7 @@ export function TrustSection() {
                     </div>
                     <div className="trust-card reveal" style={{ '--i': 1 } as React.CSSProperties}>
                         <div className="trust-icon">
-                            <img src="/icons/Section 7. Trust/Экспобанк и Deutscher Agent.svg" alt="Clients" className="w-10 h-10" />
+                            <img src="/icons/section-7-trust/ekspobank-i-deutscher-agent.svg" alt="Clients" className="w-10 h-10" />
                         </div>
                         <div>
                             <h4>Экспобанк и Deutscher Agent</h4>
@@ -48,7 +48,7 @@ export function TrustSection() {
                     </div>
                     <div className="trust-card reveal" style={{ '--i': 2 } as React.CSSProperties}>
                         <div className="trust-icon">
-                            <img src="/icons/Section 7. Trust/Команда из 8 человек.svg" alt="Team" className="w-10 h-10" />
+                            <img src="/icons/section-7-trust/komanda-iz-8-chelovek.svg" alt="Team" className="w-10 h-10" />
                         </div>
                         <div>
                             <h4>Команда из 8 человек</h4>
@@ -57,7 +57,7 @@ export function TrustSection() {
                     </div>
                     <div className="trust-card reveal" style={{ '--i': 3 } as React.CSSProperties}>
                         <div className="trust-icon">
-                            <img src="/icons/Section 7. Trust/Прозрачность договор и сроки.svg" alt="Contract" className="w-10 h-10" />
+                            <img src="/icons/section-7-trust/prozrachnost-dogovor-i-sroki.svg" alt="Contract" className="w-10 h-10" />
                         </div>
                         <div>
                             <h4>Прозрачность: договор и сроки</h4>
@@ -66,7 +66,7 @@ export function TrustSection() {
                     </div>
                     <div className="trust-card reveal" style={{ '--i': 4 } as React.CSSProperties}>
                         <div className="trust-icon">
-                            <img src="/icons/Section 7. Trust/Детализация ТЗ.svg" alt="TZ" className="w-10 h-10" />
+                            <img src="/icons/section-7-trust/detalizatsiya-tz.svg" alt="TZ" className="w-10 h-10" />
                         </div>
                         <div>
                             <h4>Детализация ТЗ</h4>
@@ -75,7 +75,7 @@ export function TrustSection() {
                     </div>
                     <div className="trust-card reveal" style={{ '--i': 5 } as React.CSSProperties}>
                         <div className="trust-icon">
-                            <img src="/icons/Section 7. Trust/Понятный язык.svg" alt="Language" className="w-10 h-10" />
+                            <img src="/icons/section-7-trust/ponyatnyi-yazyk.svg" alt="Language" className="w-10 h-10" />
                         </div>
                         <div>
                             <h4>Понятный язык</h4>
