@@ -1,0 +1,319 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #004AAD;
+  --color-primary-light: #3370C2;
+  --color-primary-lighter: #E8F0FE;
+  --color-primary-bg: #F0F5FF;
+  --color-accent: #0066E0;
+
+  --color-text-primary: #1A1A2E;
+  --color-text-secondary: #4A5568;
+  --color-text-muted: #718096;
+
+  --color-border-main: #E2E8F0;
+  --color-border-light: #EDF2F7;
+
+  --color-bg-white: #FFFFFF;
+  --color-bg-section: #F7FAFF;
+  --color-bg-card: #FFFFFF;
+
+  --shadow-sm: 0 1px 3px rgba(0, 74, 173, 0.06);
+  --shadow-md: 0 4px 16px rgba(0, 74, 173, 0.08);
+  --shadow-lg: 0 8px 32px rgba(0, 74, 173, 0.1);
+  --shadow-xl: 0 16px 48px rgba(0, 74, 173, 0.12);
+  --shadow-card: 0 2px 12px rgba(0, 74, 173, 0.06);
+  --shadow-card-hover: 0 8px 30px rgba(0, 74, 173, 0.12);
+}
+
+@layer base {
+  :root {
+    --primary: #004AAD;
+    --primary-light: #3370C2;
+    --primary-lighter: #E8F0FE;
+    --primary-bg: #F0F5FF;
+    --accent: #0066E0;
+    --cta-gradient: linear-gradient(135deg, #004AAD 0%, #0066E0 100%);
+    --bg-white: #FFFFFF;
+    --bg-section: #F7FAFF;
+    --bg-card: #FFFFFF;
+    --text-primary: #1A1A2E;
+    --text-secondary: #4A5568;
+    --text-muted: #718096;
+    --border: #E2E8F0;
+    --border-light: #EDF2F7;
+    --header-h: 72px;
+    --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --radius-full: 100px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+    --radius-md: 12px;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif;
+  }
+
+  body {
+    @apply text-text-primary bg-bg-white leading-relaxed overflow-x-hidden antialiased;
+  }
+
+  @media (min-width: 1024px) {
+    body {
+      padding-bottom: 36px;
+      /* Space for the fixed ticker (h-9) */
+    }
+  }
+}
+
+@layer components {
+  .header {
+    @apply fixed top-0 left-0 right-0 z-[1000] h-[var(--header-h)] flex items-center transition-[var(--transition)] bg-white/80 backdrop-blur-[20px] border-b border-transparent;
+  }
+
+  .header.scrolled {
+    @apply bg-white/95 border-border-light shadow-sm;
+  }
+
+  .nav-link {
+    @apply text-sm font-medium text-text-secondary transition-[var(--transition)] cursor-pointer relative;
+  }
+
+  .nav-link::after {
+    content: '';
+    @apply absolute -bottom-1 left-0 w-0 h-[2px] bg-primary rounded-[1px] transition-[var(--transition)];
+  }
+
+  .nav-link:hover {
+    @apply text-primary;
+  }
+
+  .nav-link:hover::after {
+    @apply w-full;
+  }
+
+  .header-cta {
+    @apply inline-flex items-center gap-2 bg-[var(--cta-gradient)] text-white px-6 py-2.5 rounded-full text-sm font-semibold transition-[var(--transition)] whitespace-nowrap flex-shrink-0;
+  }
+
+  .header-cta:hover {
+    @apply -translate-y-[1px] shadow-[0_4px_16px_#004AAD4D];
+  }
+
+  .header-cta svg {
+    @apply w-4 h-4 transition-[var(--transition)];
+  }
+
+  .header-cta:hover svg {
+    @apply translate-x-0.5;
+  }
+
+  .burger {
+    @apply flex flex-col gap-[5px] cursor-pointer p-1 z-[1001];
+  }
+
+  .burger span {
+    @apply block w-6 h-[2px] bg-text-primary rounded-[2px] transition-[var(--transition)];
+  }
+
+  .burger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+
+  .burger.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .burger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+  }
+
+  .mobile-menu {
+    @apply hidden fixed top-0 left-0 w-full h-screen bg-white/60 backdrop-blur-[40px] z-[999] flex-col justify-center items-center gap-8 transition-[var(--transition)] opacity-0 pointer-events-none;
+  }
+
+  .mobile-menu.active {
+    @apply flex opacity-100 pointer-events-auto;
+  }
+
+  .mobile-link {
+    @apply text-[22px] font-semibold text-text-primary transition-[var(--transition)];
+  }
+
+  .mobile-link:hover {
+    @apply text-primary;
+  }
+}
+
+@layer utilities {
+  .clip-text-gradient {
+    background: linear-gradient(-75deg, var(--color-primary) 0%, #00c6ff 50%, var(--color-primary) 100%);
+    background-size: 200% auto;
+    color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    animation: textShimmer 4s linear infinite;
+  }
+
+  .glass-backdrop {
+    @apply bg-white/65 backdrop-blur-[24px] border-t border-white/60;
+  }
+
+  .glass-backdrop-darker {
+    @apply bg-bg-section/65 backdrop-blur-[24px] border-t border-white/60;
+  }
+
+  /* New Image Icons styling */
+  .hero-badge img,
+  .header-cta img,
+  .hero-buttons img,
+  .icon-circle img,
+  .icon-wrap img,
+  .service-icon img,
+  .trust-icon img,
+  .step-icon img,
+  .metric-icon img,
+  .slider-btn img {
+    @apply object-contain flex-shrink-0;
+    max-width: 100%;
+    max-height: 100%;
+  }
+
+  .icon-circle,
+  .icon-wrap,
+  .service-icon,
+  .trust-icon,
+  .step-icon,
+  .metric-icon {
+    @apply flex items-center justify-center;
+    overflow: hidden;
+  }
+}
+
+/* Shared Icon sizing rules - outside utilities to prevent purging */
+.icon-wrap svg,
+.who-card .icon-wrap svg,
+.trust-card .trust-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.service-card .service-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.case-metric .metric-icon svg,
+.start-visual .btn-white svg {
+  width: 18px;
+  height: 18px;
+}
+
+.slider-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.start-step .step-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+@keyframes textShimmer {
+  to {
+    background-position: 200% center;
+  }
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  25% {
+    transform: translate(20px, -20px) scale(1.05);
+  }
+
+  50% {
+    transform: translate(-10px, 15px) scale(0.95);
+  }
+
+  75% {
+    transform: translate(15px, 10px) scale(1.02);
+  }
+}
+
+@keyframes cardFloat {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+
+  /* We move only -50% because the content is exactly duplicated once, 
+     so 50% of the total width equals one full original content block. */
+}
+
+.animate-marquee {
+  animation: marquee 45s linear infinite;
+  display: flex;
+  width: max-content;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Base custom classes to match index.html naming */
+.container-custom {
+  @apply max-w-[1200px] mx-auto px-6;
+}
+
+.section-label {
+  @apply text-[13px] font-semibold uppercase tracking-[2px] text-primary mb-3;
+}
+
+.section-title {
+  font-size: clamp(28px, 4vw, 42px);
+  @apply font-bold leading-[1.2] text-text-primary mb-4;
+}
+
+.section-subtitle {
+  @apply text-lg text-text-secondary leading-relaxed max-w-[600px] mx-auto;
+}
+
+@media (min-width: 641px) {
+  .nowrap-desktop {
+    white-space: nowrap;
+  }
+}
+
+/* Sections glass effects */
+.who-section,
+.cases-section,
+.team-section {
+  @apply bg-bg-section/65 backdrop-blur-[24px] border-t border-white/60;
+}
+
+.services-section,
+.process-section,
+.trust-section {
+  @apply bg-white/65 backdrop-blur-[24px] border-t border-white/60;
+}
