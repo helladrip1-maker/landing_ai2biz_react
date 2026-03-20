@@ -73,7 +73,7 @@ export function ServicesSection() {
                         <p>Автоматическая квалификация лидов, прогрев и доведение до покупки через чат-бота в Telegram</p>
                         <div className="service-footer">
                             <a href="https://t.me/it_ai2biz_bot?start=consult" target="_blank" rel="noreferrer" className="btn btn-outline btn-sm group">Обсудить
-                                <span className="inline-block w-5 h-5 ml-2 bg-primary group-hover:bg-white transition-colors flex-shrink-0" style={{ maskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", WebkitMaskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></a>
+                                <span className="inline-block w-5 h-5 ml-2 bg-primary group-hover:bg-white transition-colors flex-shrink-0" style={{ maskImage: "url('/icons/ctas/arrowupright.svg')", WebkitMaskImage: "url('/icons/ctas/arrowupright.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></a>
                         </div>
                     </div>
                     <div className="service-card reveal" style={{ '--i': 1 } as React.CSSProperties}>
@@ -86,7 +86,7 @@ export function ServicesSection() {
                         <p>Настройка искусственного интеллекта для автоматических ответов клиентам 24/7 со сложными сценариями</p>
                         <div className="service-footer">
                             <a href="https://t.me/it_ai2biz_bot?start=consult" target="_blank" rel="noreferrer" className="btn btn-outline btn-sm group">Обсудить
-                                <span className="inline-block w-5 h-5 ml-2 bg-primary group-hover:bg-white transition-colors flex-shrink-0" style={{ maskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", WebkitMaskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></a>
+                                <span className="inline-block w-5 h-5 ml-2 bg-primary group-hover:bg-white transition-colors flex-shrink-0" style={{ maskImage: "url('/icons/ctas/arrowupright.svg')", WebkitMaskImage: "url('/icons/ctas/arrowupright.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></a>
                         </div>
                     </div>
                     <div className="service-card reveal" style={{ '--i': 2 } as React.CSSProperties}>
@@ -99,7 +99,7 @@ export function ServicesSection() {
                         <p>Telegram-бот для автоматизации внутренних бизнес-процессов: сортировка и фильтрация, задачи, отчёты, уведомления</p>
                         <div className="service-footer">
                             <a href="https://t.me/it_ai2biz_bot?start=consult" target="_blank" rel="noreferrer" className="btn btn-outline btn-sm group">Обсудить
-                                <span className="inline-block w-5 h-5 ml-2 bg-primary group-hover:bg-white transition-colors flex-shrink-0" style={{ maskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", WebkitMaskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></a>
+                                <span className="inline-block w-5 h-5 ml-2 bg-primary group-hover:bg-white transition-colors flex-shrink-0" style={{ maskImage: "url('/icons/ctas/arrowupright.svg')", WebkitMaskImage: "url('/icons/ctas/arrowupright.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></a>
                         </div>
                     </div>
                 </div>
@@ -113,7 +113,7 @@ export function ServicesSection() {
                         <p>Быстрая разработка минимально жизнеспособного продукта с фокусом на ключевые функции</p>
                         <div className="service-footer">
                             <a href="https://t.me/it_ai2biz_bot?start=consult" target="_blank" rel="noreferrer" className="btn btn-outline btn-sm group">Обсудить
-                                <span className="inline-block w-5 h-5 ml-2 bg-primary group-hover:bg-white transition-colors flex-shrink-0" style={{ maskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", WebkitMaskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></a>
+                                <span className="inline-block w-5 h-5 ml-2 bg-primary group-hover:bg-white transition-colors flex-shrink-0" style={{ maskImage: "url('/icons/ctas/arrowupright.svg')", WebkitMaskImage: "url('/icons/ctas/arrowupright.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></a>
                         </div>
                     </div>
                     <div className="service-card reveal" style={{ '--i': 1 } as React.CSSProperties}>
@@ -125,7 +125,7 @@ export function ServicesSection() {
                         <p>Технически сложные сайты и спецпроекты с нестандартными механиками</p>
                         <div className="service-footer">
                             <a href="https://t.me/it_ai2biz_bot?start=consult" target="_blank" rel="noreferrer" className="btn btn-outline btn-sm group">Обсудить
-                                <span className="inline-block w-5 h-5 ml-2 bg-primary group-hover:bg-white transition-colors flex-shrink-0" style={{ maskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", WebkitMaskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></a>
+                                <span className="inline-block w-5 h-5 ml-2 bg-primary group-hover:bg-white transition-colors flex-shrink-0" style={{ maskImage: "url('/icons/ctas/arrowupright.svg')", WebkitMaskImage: "url('/icons/ctas/arrowupright.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></a>
                         </div>
                     </div>
                 </div>

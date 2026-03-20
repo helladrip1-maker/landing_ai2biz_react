@@ -100,7 +100,7 @@ export function CasesSection() {
                                             <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/section-4-resultscases/case-1/okupaemost-2-nedeli.svg')", WebkitMaskImage: "url('/icons/section-4-resultscases/case-1/okupaemost-2-nedeli.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Окупаемость — 2 недели</span>
                                         </div>
                                     </div>
-                                    <a href="https://t.me/Deutscher_Agent_bot" target="_blank" rel="noreferrer" className="btn btn-outline btn-sm group" style={{ marginTop: '20px' }}>Посмотреть бота <span className="inline-block w-5 h-5 ml-2 bg-primary group-hover:bg-white transition-colors flex-shrink-0" style={{ maskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", WebkitMaskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></a>
+                                    <a href="https://t.me/Deutscher_Agent_bot" target="_blank" rel="noreferrer" className="btn btn-outline btn-sm group" style={{ marginTop: '20px' }}>Посмотреть бота <span className="inline-block w-5 h-5 ml-2 bg-primary group-hover:bg-white transition-colors flex-shrink-0" style={{ maskImage: "url('/icons/ctas/arrowupright.svg')", WebkitMaskImage: "url('/icons/ctas/arrowupright.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></a>
                                 </div>
                                 <div className="case-visual">
                                     <img src="/cases/case-1-deutscher.png" alt="Deutscher Agent Case" className="case-img" />
@@ -144,7 +144,7 @@ export function CasesSection() {
                                             <div className="metric-icon"><span className="inline-block w-full h-full bg-accent flex-shrink-0" style={{ maskImage: "url('/icons/section-4-resultscases/case-3/slozhnye-voprosy-cheloveku.svg')", WebkitMaskImage: "url('/icons/section-4-resultscases/case-3/slozhnye-voprosy-cheloveku.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></div><span>Сложные вопросы → человеку</span>
                                         </div>
                                     </div>
-                                    <a href="https://t.me/deutscheragent_consult" target="_blank" rel="noreferrer" className="btn btn-outline btn-sm group" style={{ marginTop: '20px' }}>Открыть канал <span className="inline-block w-5 h-5 ml-2 bg-primary group-hover:bg-white transition-colors flex-shrink-0" style={{ maskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", WebkitMaskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></a>
+                                    <a href="https://t.me/deutscheragent_consult" target="_blank" rel="noreferrer" className="btn btn-outline btn-sm group" style={{ marginTop: '20px' }}>Открыть канал <span className="inline-block w-5 h-5 ml-2 bg-primary group-hover:bg-white transition-colors flex-shrink-0" style={{ maskImage: "url('/icons/ctas/arrowupright.svg')", WebkitMaskImage: "url('/icons/ctas/arrowupright.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span></a>
                                 </div>
                                 <div className="case-visual">
                                     <img src="/cases/case-2-chatbot.png" alt="Deutscher Agent Chatbot Case" className="case-img" />
@@ -177,7 +177,7 @@ export function CasesSection() {
                     </div>
                     <div className="slider-controls">
                         <button className="slider-btn group" onClick={prevSlide} aria-label="Previous">
-                            <span className="inline-block w-5 h-5 bg-primary group-hover:bg-white transition-colors" style={{ maskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", WebkitMaskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center", transform: 'rotate(-135deg)' }}></span>
+                            <span className="inline-block w-5 h-5 bg-primary group-hover:bg-white transition-colors" style={{ maskImage: "url('/icons/ctas/arrowupright.svg')", WebkitMaskImage: "url('/icons/ctas/arrowupright.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center", transform: 'rotate(-135deg)' }}></span>
                         </button>
                         <div className="slider-dots">
                             {Array.from({ length: totalSlides }).map((_, idx) => (
@@ -189,7 +189,7 @@ export function CasesSection() {
                             ))}
                         </div>
                         <button className="slider-btn group" onClick={nextSlide} aria-label="Next">
-                            <span className="inline-block w-5 h-5 bg-primary group-hover:bg-white transition-colors" style={{ maskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", WebkitMaskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center", transform: 'rotate(45deg)' }}></span>
+                            <span className="inline-block w-5 h-5 bg-primary group-hover:bg-white transition-colors" style={{ maskImage: "url('/icons/ctas/arrowupright.svg')", WebkitMaskImage: "url('/icons/ctas/arrowupright.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center", transform: 'rotate(45deg)' }}></span>
                         </button>
                     </div>
                 </div>
