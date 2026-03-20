@@ -66,7 +66,7 @@ export function StartSection() {
                         <p>Напишите «Консультация» в Telegram, чтобы забронировать место на бесплатный созвон в&nbsp;течение 24&nbsp;часов</p>
                         <a href="https://t.me/it_ai2biz_bot?start=consult" target="_blank" rel="noreferrer" className="btn-white group vibrate-btn">
                             Написать в Telegram
-                            <span className="inline-block w-4 h-4 ml-2 bg-primary group-hover:bg-primary/80 transition-colors flex-shrink-0" style={{ maskImage: "url('/icons/CTA\\'s/pointer.arrow.svg')", WebkitMaskImage: "url('/icons/CTA\\'s/pointer.arrow.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
+                            <span className="inline-block w-4 h-4 ml-2 bg-primary group-hover:bg-primary/80 transition-colors flex-shrink-0" style={{ maskImage: "url('/icons/ctas/pointerarrow.svg')", WebkitMaskImage: "url('/icons/ctas/pointerarrow.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
                         </a>
                     </div>
                 </div>

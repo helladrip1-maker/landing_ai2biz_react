@@ -86,7 +86,7 @@ export function Header() {
 
                     <a href="https://t.me/it_ai2biz_bot?start=consult" target="_blank" rel="noreferrer" className={ctaClass}>
                         Записаться на созвон
-                        <span className="inline-block w-4 h-4 ml-2 bg-white group-hover:translate-x-0.5 transition-transform flex-shrink-0" style={{ maskImage: "url('/icons/CTA\\'s/pointer.arrow.ipad.rays.svg')", WebkitMaskImage: "url('/icons/CTA\\'s/pointer.arrow.ipad.rays.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
+                        <span className="inline-block w-4 h-4 ml-2 bg-white group-hover:translate-x-0.5 transition-transform flex-shrink-0" style={{ maskImage: "url('/icons/ctas/pointerarrowipadrays.svg')", WebkitMaskImage: "url('/icons/ctas/pointerarrowipadrays.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
                     </a>
 
                     <div className={`burger md:hidden ${isMenuOpen ? 'active' : ''}`} onClick={toggleMenu} id="burger">
@@ -110,7 +110,7 @@ export function Header() {
                 ))}
                 <a href="https://t.me/it_ai2biz_bot?start=consult" target="_blank" rel="noreferrer" className={mobileCtaClass} onClick={closeMenu}>
                     Написать в Telegram
-                    <span className="inline-block w-4 h-4 ml-2 bg-white group-hover:translate-x-0.5 transition-transform flex-shrink-0" style={{ maskImage: "url('/icons/CTA\\'s/pointer.arrow.ipad.rays.svg')", WebkitMaskImage: "url('/icons/CTA\\'s/pointer.arrow.ipad.rays.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
+                    <span className="inline-block w-4 h-4 ml-2 bg-white group-hover:translate-x-0.5 transition-transform flex-shrink-0" style={{ maskImage: "url('/icons/ctas/pointerarrowipadrays.svg')", WebkitMaskImage: "url('/icons/ctas/pointerarrowipadrays.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
                 </a>
             </div>
         </>

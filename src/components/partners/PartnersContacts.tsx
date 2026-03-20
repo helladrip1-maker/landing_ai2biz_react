@@ -24,13 +24,13 @@ export function PartnersContacts() {
                     <p>Напишите нам в Telegram, и мы обсудим условия сотрудничества</p>
                     <a href="https://t.me/mikhaildmitrenko" target="_blank" rel="noreferrer" className="btn btn-primary group" style={{ background: 'white', color: 'var(--primary)', border: 'none' }}>
                         Написать @mikhaildmitrenko
-                        <span className="inline-block w-4 h-4 ml-2 bg-current flex-shrink-0" style={{ maskImage: "url('/icons/CTA\\'s/pointer.arrow.svg')", WebkitMaskImage: "url('/icons/CTA\\'s/pointer.arrow.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
+                        <span className="inline-block w-4 h-4 ml-2 bg-current flex-shrink-0" style={{ maskImage: "url('/icons/ctas/pointerarrow.svg')", WebkitMaskImage: "url('/icons/ctas/pointerarrow.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center" }}></span>
                     </a>
                 </div>
 
                 <div style={{ textAlign: 'center', marginTop: '40px' }}>
                     <Link to="/" onClick={() => window.scrollTo(0, 0)} className="btn btn-outline group" style={{ background: 'white', color: 'var(--text)' }}>
-                        <span className="inline-block w-4 h-4 mr-2 bg-current flex-shrink-0" style={{ maskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", WebkitMaskImage: "url('/icons/CTA\\'s/arrow.up.right.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center", transform: 'rotate(225deg)' }}></span>
+                        <span className="inline-block w-4 h-4 mr-2 bg-current flex-shrink-0" style={{ maskImage: "url('/icons/ctas/arrowupright.svg')", WebkitMaskImage: "url('/icons/ctas/arrowupright.svg')", maskSize: "contain", WebkitMaskSize: "contain", maskRepeat: "no-repeat", WebkitMaskRepeat: "no-repeat", maskPosition: "center", WebkitMaskPosition: "center", transform: 'rotate(225deg)' }}></span>
                         Вернуться на главную
                     </Link>
                 </div>

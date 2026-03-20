@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AI2BIZ favicon">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f6eff"/>
+      <stop offset="100%" stop-color="#39b6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <path d="M32 14 15 50h9.5l3-7h8.9l3 7H49L32 14Zm-1 19 1-2.3 1 2.3 3.2 7.2h-8.4L31 33Z" fill="#fff"/>
+</svg>
