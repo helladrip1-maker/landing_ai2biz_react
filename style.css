@@ -801,6 +801,23 @@ section {
 }
 
 /* ============================================
+   SUBSCRIPTION
+   ============================================ */
+.subscription-section {
+  background: var(--bg-section);
+}
+
+.subscription-note {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+.subscription-note .hero-badge {
+  margin-bottom: 0;
+}
+
+/* ============================================
    CASES / RESULTS
    ============================================ */
 .cases-section {
